@@ -228,13 +228,3 @@ Navigate to `http://localhost:3000`
 4. Test thoroughly
 5. Submit a pull request
 
-
-
-## 🆘 Support
-
-For support and questions, please open an issue in the repository.
-
----
-
-**Built with ❤️ using the MERN stack**
-
